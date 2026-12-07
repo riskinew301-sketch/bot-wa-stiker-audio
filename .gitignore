@@ -1,0 +1,12 @@
+node_modules/
+auth/
+auth-*/
+.env
+.env.*
+!.env.example
+*.log
+.DS_Store
+media/*.mp3
+media/*.wav
+media/*.m4a
+media/*.ogg

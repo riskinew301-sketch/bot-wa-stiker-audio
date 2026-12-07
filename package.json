@@ -1,0 +1,27 @@
+{
+  "name": "flowia-style-wa-bot",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Independent WhatsApp Web bot with sticker and audio-sticker workflows.",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js",
+    "test": "node --test",
+    "check": "node --check src/index.js && node --test"
+  },
+  "dependencies": {
+    "@pontalabs/baileys": "1.2.26",
+    "dotenv": "^16.4.7",
+    "express": "^5.1.0",
+    "pino": "^9.6.0",
+    "qrcode-terminal": "^0.12.0"
+  },
+  "overrides": {
+    "sharp": "^0.35.5"
+  }
+}
