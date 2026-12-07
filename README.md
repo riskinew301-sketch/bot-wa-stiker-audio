@@ -1,4 +1,4 @@
-# Bot Stiker WhatsApp — Flowia-style MVP
+# Bot Stiker WhatsApp For Android
 
 Implementasi independen dengan fitur utama stiker biasa dan stiker bersuara. **Bukan source code Flowia, bukan hasil pembobolan backend, dan bukan clone lengkap SaaS Flowia.** Tidak terafiliasi dengan Flowia/Meta/WhatsApp. Panduan publik Flowia dijadikan referensi kebutuhan; source backend-nya tidak tersedia. Ghidra tidak digunakan karena ini layanan web, bukan binary lokal yang tersedia untuk dianalisis.
 
